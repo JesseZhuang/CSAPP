@@ -20,3 +20,11 @@ TEST(heap, ipo) {
     vector<int> profits4 = {5, 10}, capital4 = {3, 5};
     EXPECT_EQ(sol.findMaximizedCapital(2, 0, profits4, capital4), 0);
 }
+
+TEST(heap, ipo_highest_affordable_projects) {
+    SolutionIPO sol;
+    vector<int> profits = {1, 2, 3};
+    vector<int> capital = {0, 1, 2};
+
+    EXPECT_EQ(sol.findMaximizedCapital(2, 2, profits, capital), 7);
+}
